@@ -1,0 +1,3 @@
+C:/Users/user/OneDrive/Desktop/Нетология/Базовое программирование/Урок 10. CMake/my_first_cmake_project/out/build/x64-Debug/CMakeFiles/my_first_cmake_program.dir
+C:/Users/user/OneDrive/Desktop/Нетология/Базовое программирование/Урок 10. CMake/my_first_cmake_project/out/build/x64-Debug/CMakeFiles/edit_cache.dir
+C:/Users/user/OneDrive/Desktop/Нетология/Базовое программирование/Урок 10. CMake/my_first_cmake_project/out/build/x64-Debug/CMakeFiles/rebuild_cache.dir
